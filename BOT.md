@@ -1,5 +1,7 @@
 # Telegram bot — tadbirlarga ro'yxatdan o'tish
 
+**Bot: [@nt_events_bot](https://t.me/nt_events_bot)** — ishga tushirilgan.
+
 Najot Ta'lim Maktabi tadbirlariga o'quvchilar Telegram orqali ro'yxatdan o'tadi.
 Arizalar Jotform jadvaliga tushadi.
 
@@ -10,7 +12,7 @@ Arizalar Jotform jadvaliga tushadi.
 | `api/telegram.js` | Botning asosiy kodi (webhook) |
 | `api/_events.js` | **Tadbirlar ro'yxati — faqat shu faylni tahrirlaysiz** |
 
-## Bir marta sozlash
+## Sozlash (bajarilgan)
 
 1. Telegramda **@BotFather** ga `/newbot` yuboring, bot nomini bering.
    BotFather sizga **token** beradi (uzun matn). Uni hech kimga bermang.
@@ -66,9 +68,9 @@ bot menyusidan yo'qoladi, lekin eski arizalar saqlanib qoladi.
 Har bir tadbirga alohida havola ishlaydi — posterdagi QR kodga shuni qo'ysa bo'ladi:
 
 ```
-https://t.me/BOT_NOMI?start=hackaton
-https://t.me/BOT_NOMI?start=togarak
-https://t.me/BOT_NOMI?start=smarthome
+https://t.me/nt_events_bot?start=hackaton
+https://t.me/nt_events_bot?start=togarak
+https://t.me/nt_events_bot?start=smarthome
 ```
 
 Bu havolani ochgan o'quvchi to'g'ridan-to'g'ri o'sha tadbir anketasiga tushadi.
