@@ -20,7 +20,8 @@ const EVENTS = [
       "🗓 19-dekabr, shanba · 09:00–13:00\n" +
       "📍 Kutubxona\n" +
       "👥 Jamoa: 2–4 kishi, 5–11-sinf\n\n" +
-      "Muammo tanlov kuni e'lon qilinadi. Yechim topishga — 4 soat.",
+      "Muammo tanlov kuni e'lon qilinadi. Yechim topishga — 4 soat.\n\n" +
+      "🏆 Mukofot: qimmatbaho sovg'alar, sertifikat, kitob vaucheri va coin.",
     steps: [
       { label: "Jamoa nomi", field: "ism", prompt: "Jamoangiz nomini yozing." },
       { label: "Kapitan", field: "extra", prompt: "Kapitanning ism familiyasini yozing." },
@@ -37,7 +38,8 @@ const EVENTS = [
     done:
       "Arizangiz qabul qilindi! 🏆\n\n" +
       "19-dekabr, shanba, 09:00 da kutubxonada kutamiz.\n" +
-      "Noutbuk va zaryadlagich olib kelishni unutmang.",
+      "Noutbuk va zaryadlagich olib kelishni unutmang.\n\n" +
+      "G'oliblarni qimmatbaho sovg'alar kutmoqda 🏆",
   },
   {
     id: "togarak",
