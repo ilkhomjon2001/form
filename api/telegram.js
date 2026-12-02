@@ -108,8 +108,17 @@ const WELCOME =
   "Bu — Najot Taʼlim Maktabi tadbirlariga roʻyxatdan oʻtish boti.\n" +
   "Quyidagi tadbirlardan birini tanlang:";
 
+const SITE = process.env.SITE_URL || "https://hackaton-form-lilac.vercel.app";
+
 async function startEvent(chat_id, ev) {
   await send(chat_id, `${ev.button}\n\n${ev.info}`);
+  if (ev.rules && ev.rules.file) {
+    await tg("sendDocument", {
+      chat_id,
+      document: `${SITE}/${ev.rules.file}`,
+      caption: ev.rules.caption || "📄 Qoidalar",
+    });
+  }
   const step = ev.steps[0];
   return send(chat_id, render(ev, [], step.prompt), {
     reply_markup: { force_reply: true },

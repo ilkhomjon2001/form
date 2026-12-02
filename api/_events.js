@@ -22,6 +22,10 @@ const EVENTS = [
       "👥 Jamoa: 2–4 kishi, 5–11-sinf\n\n" +
       "Muammo tanlov kuni eʼlon qilinadi. Yechim topishga — 4 soat.\n\n" +
       "🏆 Mukofot: qimmatbaho sovgʻalar, sertifikat, kitob vaucheri va coin.",
+    rules: {
+      file: "qoidalar-hackaton.pdf",
+      caption: "📄 Hackaton qoidalari — roʻyxatdan oʻtishdan oldin oʻqib chiqing.",
+    },
     steps: [
       { label: "Jamoa nomi", field: "ism", prompt: "Jamoangiz nomini yozing." },
       { label: "Kapitan", field: "extra", prompt: "Kapitanning ism familiyasini yozing." },
@@ -74,6 +78,10 @@ const EVENTS = [
       "📍 Robototexnika xonasi\n\n" +
       "Oʻquvchilarning aqlli uy loyihalari jonli namoyishi. " +
       "Har bir jamoa loyihasini 5 daqiqada taqdim etadi.",
+    rules: {
+      file: "qoidalar-smarthome.pdf",
+      caption: "📄 Taqdimot qoidalari va xavfsizlik talablari — albatta oʻqib chiqing.",
+    },
     steps: [
       { label: "Ism familiya", field: "ism", prompt: "Ism va familiyangizni yozing." },
       { label: "Sinf", field: "sinf", check: "sinf", prompt: "Necha-sinfda oʻqiysiz? (faqat raqam: 5–11)" },
