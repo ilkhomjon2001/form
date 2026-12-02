@@ -1,13 +1,13 @@
 // ───────────────────────────────────────────────────────────────
-//  TADBIRLAR RO'YXATI
+//  TADBIRLAR ROʻYXATI
 //
-//  Yangi tadbir qo'shish uchun shu faylga yangi blok qo'shing va
-//  GitHub'ga saqlang — Vercel o'zi qayta joylashtiradi.
+//  Yangi tadbir qoʻshish uchun shu faylga yangi blok qoʻshing va
+//  GitHubʼga saqlang — Vercel oʻzi qayta joylashtiradi.
 //
 //  field: "ism" | "sinf" | "telefon" | "ota_ona" | "extra"
-//         ("extra" — "Qo'shimcha ma'lumot" ustuniga yoziladi)
-//  check: "sinf" | "telefon" | yo'q
-//  optional: true  — o'quvchi "-" yuborib o'tkazib yuborishi mumkin
+//         ("extra" — "Qoʻshimcha maʼlumot" ustuniga yoziladi)
+//  check: "sinf" | "telefon" | yoʻq
+//  optional: true  — oʻquvchi "-" yuborib oʻtkazib yuborishi mumkin
 // ───────────────────────────────────────────────────────────────
 
 const EVENTS = [
@@ -20,18 +20,18 @@ const EVENTS = [
       "🗓 19-dekabr, shanba · 09:00–13:00\n" +
       "📍 Kutubxona\n" +
       "👥 Jamoa: 2–4 kishi, 5–11-sinf\n\n" +
-      "Muammo tanlov kuni e'lon qilinadi. Yechim topishga — 4 soat.\n\n" +
-      "🏆 Mukofot: qimmatbaho sovg'alar, sertifikat, kitob vaucheri va coin.",
+      "Muammo tanlov kuni eʼlon qilinadi. Yechim topishga — 4 soat.\n\n" +
+      "🏆 Mukofot: qimmatbaho sovgʻalar, sertifikat, kitob vaucheri va coin.",
     steps: [
       { label: "Jamoa nomi", field: "ism", prompt: "Jamoangiz nomini yozing." },
       { label: "Kapitan", field: "extra", prompt: "Kapitanning ism familiyasini yozing." },
-      { label: "Kapitan sinfi", field: "sinf", check: "sinf", prompt: "Kapitan necha-sinfda o'qiydi? (faqat raqam: 5–11)" },
-      { label: "Telefon", field: "telefon", check: "telefon", prompt: "Bog'lanish uchun telefon raqam yuboring.\nMasalan: +998901234567" },
+      { label: "Kapitan sinfi", field: "sinf", check: "sinf", prompt: "Kapitan necha-sinfda oʻqiydi? (faqat raqam: 5–11)" },
+      { label: "Telefon", field: "telefon", check: "telefon", prompt: "Bogʻlanish uchun telefon raqam yuboring.\nMasalan: +998901234567" },
       {
-        label: "Jamoa a'zolari",
+        label: "Jamoa aʼzolari",
         field: "extra",
         prompt:
-          "Jamoa a'zolarini yozing — har birini yangi qatorda:\n" +
+          "Jamoa aʼzolarini yozing — har birini yangi qatorda:\n" +
           "Ism Familiya — sinf\n\nMasalan:\nAli Valiyev — 8\nNodira Karimova — 9",
       },
     ],
@@ -39,30 +39,30 @@ const EVENTS = [
       "Arizangiz qabul qilindi! 🏆\n\n" +
       "19-dekabr, shanba, 09:00 da kutubxonada kutamiz.\n" +
       "Noutbuk va zaryadlagich olib kelishni unutmang.\n\n" +
-      "G'oliblarni qimmatbaho sovg'alar kutmoqda 🏆",
+      "Gʻoliblarni qimmatbaho sovgʻalar kutmoqda 🏆",
   },
   {
     id: "togarak",
-    title: "Musobaqa robototexnikasi to'garagi",
-    button: "🤖 Robototexnika to'garagi",
+    title: "Musobaqa robototexnikasi toʻgaragi",
+    button: "🤖 Robototexnika toʻgaragi",
     active: true,
     info:
       "🗓 Har shanba · 12:00–14:00\n" +
       "📍 Robototexnika xonasi\n" +
-      "👥 5–11-sinf · 15 o'rin\n\n" +
-      "Shartlar: doimiy qatnashish, fanlardan qarzdorlik bo'lmasligi, " +
-      "xulq-atvor bahosi yaxshi bo'lishi, ota-ona roziligi va kirish suhbati.",
+      "👥 5–11-sinf · 15 oʻrin\n\n" +
+      "Shartlar: doimiy qatnashish, fanlardan qarzdorlik boʻlmasligi, " +
+      "xulq-atvor bahosi yaxshi boʻlishi, ota-ona roziligi va kirish suhbati.",
     steps: [
       { label: "Ism familiya", field: "ism", prompt: "Ism va familiyangizni yozing." },
-      { label: "Sinf", field: "sinf", check: "sinf", prompt: "Necha-sinfda o'qiysiz? (faqat raqam: 5–11)" },
+      { label: "Sinf", field: "sinf", check: "sinf", prompt: "Necha-sinfda oʻqiysiz? (faqat raqam: 5–11)" },
       { label: "Telefon", field: "telefon", check: "telefon", prompt: "Telefon raqamingizni yuboring.\nMasalan: +998901234567" },
       { label: "Ota-ona", field: "ota_ona", prompt: "Ota-onangizning ismi va telefon raqamini yozing.\nMasalan: Valiyev Akmal — +998901234567" },
-      { label: "Nima uchun", field: "extra", prompt: "Nima uchun to'garakka qatnashmoqchisiz? 1–2 gapda yozing." },
+      { label: "Nima uchun", field: "extra", prompt: "Nima uchun toʻgarakka qatnashmoqchisiz? 1–2 gapda yozing." },
     ],
     done:
       "Arizangiz qabul qilindi! 🤖\n\n" +
-      "Kirish suhbati vaqti haqida ustozlar siz bilan bog'lanadi.\n" +
-      "O'rinlar soni cheklangan — 15 kishi.",
+      "Kirish suhbati vaqti haqida ustozlar siz bilan bogʻlanadi.\n" +
+      "Oʻrinlar soni cheklangan — 15 kishi.",
   },
   {
     id: "smarthome",
@@ -72,18 +72,18 @@ const EVENTS = [
     info:
       "🗓 12-dekabr, shanba · 14:00\n" +
       "📍 Robototexnika xonasi\n\n" +
-      "O'quvchilarning aqlli uy loyihalari jonli namoyishi. " +
+      "Oʻquvchilarning aqlli uy loyihalari jonli namoyishi. " +
       "Har bir jamoa loyihasini 5 daqiqada taqdim etadi.",
     steps: [
       { label: "Ism familiya", field: "ism", prompt: "Ism va familiyangizni yozing." },
-      { label: "Sinf", field: "sinf", check: "sinf", prompt: "Necha-sinfda o'qiysiz? (faqat raqam: 5–11)" },
+      { label: "Sinf", field: "sinf", check: "sinf", prompt: "Necha-sinfda oʻqiysiz? (faqat raqam: 5–11)" },
       { label: "Telefon", field: "telefon", check: "telefon", prompt: "Telefon raqamingizni yuboring.\nMasalan: +998901234567" },
       { label: "Loyiha nomi", field: "extra", prompt: "Loyihangiz nomi va qisqacha tavsifini yozing." },
       {
-        label: "Jamoa a'zolari",
+        label: "Jamoa aʼzolari",
         field: "extra",
         optional: true,
-        prompt: "Jamoa a'zolari bo'lsa yozing. Yolg'iz bo'lsangiz « - » yuboring.",
+        prompt: "Jamoa aʼzolari boʻlsa yozing. Yolgʻiz boʻlsangiz « - » yuboring.",
       },
     ],
     done:

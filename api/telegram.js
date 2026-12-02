@@ -1,6 +1,6 @@
-// Najot Ta'lim Maktabi — tadbirlarga ro'yxatdan o'tish boti
+// Najot Taʼlim Maktabi — tadbirlarga roʻyxatdan oʻtish boti
 // Vercel serverless webhook. Holat (state) alohida bazada emas —
-// botning oldingi xabari matnidan o'qiladi, shuning uchun hech narsa yo'qolmaydi.
+// botning oldingi xabari matnidan oʻqiladi, shuning uchun hech narsa yoʻqolmaydi.
 
 const { EVENTS } = require("./_events");
 
@@ -26,7 +26,7 @@ async function tg(method, payload) {
 const send = (chat_id, text, extra = {}) =>
   tg("sendMessage", { chat_id, text, disable_web_page_preview: true, ...extra });
 
-// ───────────────────────────── holat: xabar matnidan o'qish
+// ───────────────────────────── holat: xabar matnidan oʻqish
 
 function activeEvents() {
   return EVENTS.filter((e) => e.active !== false);
@@ -76,18 +76,18 @@ function validate(step, value) {
   if (step.check === "sinf") {
     const n = parseInt(v.replace(/\D/g, ""), 10);
     if (!n || n < 5 || n > 11)
-      return { ok: false, msg: "Sinf 5 dan 11 gacha bo'lishi kerak. Faqat raqam yuboring." };
+      return { ok: false, msg: "Sinf 5 dan 11 gacha boʻlishi kerak. Faqat raqam yuboring." };
     return { ok: true, value: String(n) };
   }
 
   if (step.check === "telefon") {
     const d = v.replace(/\D/g, "");
     if (d.length < 9)
-      return { ok: false, msg: "Telefon raqam to'liq emas. Masalan: +998901234567" };
+      return { ok: false, msg: "Telefon raqam toʻliq emas. Masalan: +998901234567" };
     return { ok: true, value: d.length === 9 ? "+998" + d : "+" + d.replace(/^\+/, "") };
   }
 
-  if (v.length < 2) return { ok: false, msg: "Juda qisqa. Iltimos, to'liqroq yozing." };
+  if (v.length < 2) return { ok: false, msg: "Juda qisqa. Iltimos, toʻliqroq yozing." };
   return { ok: true, value: v };
 }
 
@@ -105,7 +105,7 @@ function menu() {
 
 const WELCOME =
   "Assalomu alaykum! 👋\n\n" +
-  "Bu — Najot Ta'lim Maktabi tadbirlariga ro'yxatdan o'tish boti.\n" +
+  "Bu — Najot Taʼlim Maktabi tadbirlariga roʻyxatdan oʻtish boti.\n" +
   "Quyidagi tadbirlardan birini tanlang:";
 
 async function startEvent(chat_id, ev) {
@@ -197,10 +197,10 @@ module.exports = async (req, res) => {
       await send(
         chat,
         "Buyruqlar:\n" +
-          "/start — tadbirlar ro'yxati\n" +
+          "/start — tadbirlar roʻyxati\n" +
           "/tadbirlar — qaytadan tanlash\n" +
-          "/bekor — to'ldirishni to'xtatish\n\n" +
-          "Savollar bo'lsa IT, AI yoki robototexnika ustozlariga murojaat qiling."
+          "/bekor — toʻldirishni toʻxtatish\n\n" +
+          "Savollar boʻlsa IT, AI yoki robototexnika ustozlariga murojaat qiling."
       );
       return res.status(200).send("ok");
     }
@@ -242,7 +242,7 @@ module.exports = async (req, res) => {
     if (!ok) {
       await send(
         chat,
-        "❌ Arizani saqlashda xatolik bo'ldi. Biroz kutib, /start orqali qaytadan urinib ko'ring."
+        "❌ Arizani saqlashda xatolik boʻldi. Biroz kutib, /start orqali qaytadan urinib koʻring."
       );
       return res.status(200).send("ok");
     }
