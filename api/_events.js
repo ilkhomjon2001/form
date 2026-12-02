@@ -74,8 +74,8 @@ const EVENTS = [
     button: "🏠 Smart home taqdimoti",
     active: true,
     info:
-      "🗓 12-dekabr, shanba · 14:00\n" +
-      "📍 Robototexnika xonasi\n\n" +
+      "🗓 21-dekabr, dushanba · 14:00\n" +
+      "📍 Kutubxona\n\n" +
       "Oʻquvchilarning aqlli uy loyihalari jonli namoyishi. " +
       "Har bir jamoa loyihasini 5 daqiqada taqdim etadi.",
     rules: {
@@ -96,7 +96,7 @@ const EVENTS = [
     ],
     done:
       "Arizangiz qabul qilindi! 🏠\n\n" +
-      "12-dekabr, shanba, 14:00 da robototexnika xonasida kutamiz.\n" +
+      "21-dekabr, dushanba, 14:00 da kutubxonada kutamiz.\n" +
       "Qurilmangizni va zaryadlagichni olib keling.",
   },
 ];
