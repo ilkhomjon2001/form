@@ -50,8 +50,8 @@ const EVENTS = [
       "🗓 Har shanba · 12:00–14:00\n" +
       "📍 Robototexnika xonasi\n" +
       "👥 5–11-sinf · 15 oʻrin\n\n" +
-      "Shartlar: doimiy qatnashish, fanlardan qarzdorlik boʻlmasligi, " +
-      "xulq-atvor bahosi yaxshi boʻlishi, ota-ona roziligi va kirish suhbati.",
+      "Shartlar: doimiy qatnashish, xulq-atvor bahosi yaxshi boʻlishi, " +
+      "ota-ona roziligi va kirish suhbati.",
     steps: [
       { label: "Ism familiya", field: "ism", prompt: "Ism va familiyangizni yozing." },
       { label: "Sinf", field: "sinf", check: "sinf", prompt: "Necha-sinfda oʻqiysiz? (faqat raqam: 5–11)" },
